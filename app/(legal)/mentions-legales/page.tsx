@@ -9,14 +9,6 @@ export const metadata: Metadata = {
     "Mentions légales du site Maison des Muses, institut de beauté à Saint-Martin-sur-Nohain.",
 };
 
-function MissingInformation({ children }: Readonly<{ children: string }>) {
-  return (
-    <span className="font-medium text-accent">
-      {children}
-    </span>
-  );
-}
-
 export default function LegalNoticesPage() {
   return (
     <article className="mt-10 rounded-[36px] border border-white/70 bg-white px-6 py-10 shadow-sm sm:px-10 lg:bg-white/55 lg:px-14 lg:py-14 lg:backdrop-blur-md">
@@ -41,34 +33,21 @@ export default function LegalNoticesPage() {
             <dt>Nom commercial</dt>
             <dd>{legalInformation.businessName}</dd>
             <dt>Exploitante</dt>
-            <dd>
-              <MissingInformation>{legalInformation.operator}</MissingInformation>
-            </dd>
+            <dd>{legalInformation.operator}</dd>
             <dt>Forme juridique</dt>
-            <dd>
-              <MissingInformation>
-                {legalInformation.legalStatus}
-              </MissingInformation>
-            </dd>
+            <dd>{legalInformation.legalStatus}</dd>
             <dt>Adresse</dt>
-            <dd>
-              <MissingInformation>
-                {legalInformation.postalAddress}
-              </MissingInformation>
-            </dd>
+            <dd>{legalInformation.postalAddress}</dd>
             <dt>Immatriculation</dt>
-            <dd>
-              <MissingInformation>
-                {legalInformation.registration}
-              </MissingInformation>
-            </dd>
+            <dd>{legalInformation.registration}</dd>
             <dt>E-mail</dt>
             <dd>
-              <MissingInformation>{legalInformation.email}</MissingInformation>
-            </dd>
-            <dt>Téléphone</dt>
-            <dd>
-              <MissingInformation>{legalInformation.phone}</MissingInformation>
+              <a
+                href={`mailto:${legalInformation.email}`}
+                className="underline decoration-accent underline-offset-4"
+              >
+                {legalInformation.email}
+              </a>
             </dd>
           </dl>
         </section>
@@ -77,20 +56,14 @@ export default function LegalNoticesPage() {
           <h2 id="publication" className="font-ahsing text-[30px] text-title">
             Direction de la publication
           </h2>
-          <p className="mt-4">
-            <MissingInformation>
-              {legalInformation.publicationDirector}
-            </MissingInformation>
-          </p>
+          <p className="mt-4">{legalInformation.publicationDirector}</p>
         </section>
 
         <section aria-labelledby="hosting">
           <h2 id="hosting" className="font-ahsing text-[30px] text-title">
             Hébergement
           </h2>
-          <p className="mt-4">
-            <MissingInformation>{legalInformation.host}</MissingInformation>
-          </p>
+          <p className="mt-4">{legalInformation.host}</p>
         </section>
 
         <section aria-labelledby="copyright">

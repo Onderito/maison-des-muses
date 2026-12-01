@@ -29,10 +29,10 @@ export default function PrivacyPolicyPage() {
             Responsable du traitement
           </h2>
           <p className="mt-4">
-            Le responsable du traitement est {legalInformation.businessName},
-            situé à {legalInformation.location}. Les informations
-            administratives et l’adresse électronique de contact doivent être
-            complétées dans les mentions légales avant la publication du site.
+            Le responsable du traitement est{" "}
+            {legalInformation.publicationDirector}, exploitante de{" "}
+            {legalInformation.businessName}, à {legalInformation.location}. Ses
+            coordonnées complètes figurent dans les mentions légales.
           </p>
         </section>
 
@@ -41,17 +41,30 @@ export default function PrivacyPolicyPage() {
             Données collectées sur le site
           </h2>
           <p className="mt-4">
-            À la date de mise à jour de cette politique, le site ne comporte
-            aucun formulaire, espace client, paiement en ligne, inscription à
-            une newsletter ou outil de mesure d’audience. Maison des Muses ne
-            collecte donc directement aucune donnée personnelle pendant votre
-            simple consultation du site.
+            Le site ne comporte aucun formulaire, espace client, paiement en
+            ligne ni inscription à une newsletter. Aucune donnée permettant de
+            vous identifier directement n’est collectée lors de votre simple
+            consultation du site.
           </p>
           <p className="mt-4">
             Des données techniques indispensables au fonctionnement et à la
             sécurité du site peuvent néanmoins être traitées par l’hébergeur :
             adresse IP, date et heure de connexion, type de navigateur, pages
             demandées et journaux techniques.
+          </p>
+        </section>
+
+        <section aria-labelledby="analytics">
+          <h2 id="analytics" className="font-ahsing text-[30px] text-title">
+            Mesure d’audience
+          </h2>
+          <p className="mt-4">
+            Le site utilise Vercel Analytics, un outil de mesure d’audience
+            fourni par Vercel Inc. Il établit des statistiques de fréquentation
+            agrégées — pages consultées, pays, type d’appareil, site référent —
+            sans déposer de cookie sur votre terminal et sans vous suivre d’un
+            site à l’autre. Les données sont agrégées et ne permettent pas de
+            vous identifier.
           </p>
         </section>
 
@@ -117,8 +130,9 @@ export default function PrivacyPolicyPage() {
             Cookies
           </h2>
           <p className="mt-4">
-            Le site ne dépose actuellement aucun cookie publicitaire ou de
-            mesure d’audience. Des traceurs strictement nécessaires peuvent
+            Le site ne dépose aucun cookie publicitaire. L’outil de mesure
+            d’audience décrit ci-dessus fonctionne sans cookie. Des traceurs
+            strictement nécessaires peuvent
             être utilisés par l’infrastructure technique pour assurer la
             sécurité et le fonctionnement du service. Si un outil d’analytics,
             une vidéo intégrée ou un autre traceur non essentiel est ajouté,
@@ -144,8 +158,8 @@ export default function PrivacyPolicyPage() {
             >
               {legalInformation.instagramLabel}
             </a>
-            . Une adresse e-mail dédiée devra être ajoutée ici avant la
-            publication.
+            , ou par courrier électronique à l’adresse indiquée dans les
+            mentions légales.
           </p>
           <p className="mt-4">
             Si vous estimez, après nous avoir contactés, que vos droits ne sont
